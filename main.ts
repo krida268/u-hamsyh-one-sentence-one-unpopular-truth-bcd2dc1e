@@ -1,12 +1,12 @@
 // One Sentence, One Unpopular Truth — make.fun entry.
 // Writes one sentence (1-200 chars) to /output/entry.txt: the unpopular
-// truth that "too busy to reply" is really a ranking of how much the
-// other person matters. The sting lands on the final word.
+// truth that checking on people online is really checking their life
+// is not going better than yours. The sting lands on the final word.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "You're not too busy to reply; you're just deciding how much they matter.";
+  "You don't check on people online; you check that their life isn't going better than yours.";
 
 // Gate guard: the sealed scorer accepts 1-200 UTF-8 characters.
 const chars = [...entry].length;
